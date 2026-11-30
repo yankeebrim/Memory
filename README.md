@@ -1,29 +1,26 @@
-# MemGame (in progress)
-Memory game for csc2900. DAEMON LIFE themed. Midway through step 6 of 10.
+PROJECT COMPLETED
 
+### references
+Sources the game was built from.
 
-## where its at
-Done:
-1. set up
-2. static page
-3. css: grid, card, flip
-4. first click flips a card
-5. cards built from a list in main.js
-6. (half) track two cards, compare, keep a match or flip a miss back
-7. shuffle + New Game button (onclick, like the dev.to tutorial)
+Hull, P. (2011). *VT323* [Font]. Google Fonts. https://fonts.google.com/specimen/VT323
 
-Todo:
-6. (rest) lock the board during the check, ignore the same card twice, matched cards stop being clickable
-8. cards.json + fetch
-9. move counter, win message, canvas logo
-10. modules, comments, README
+Knuth, D. E. (1997). *The art of computer programming: Vol. 2. Seminumerical algorithms* (3rd ed.). Addison-Wesley.
 
-## known bugs right now
-- click a 3rd card during the one second wait and the turn breaks
-- click the same card twice and it counts as a match
+Motz Creations LLC. (2026). *DAEMON LIFE TCG card art, character faces, and brand colors* [Artwork]. https://daemonlife.com
 
-## sources
-- dev.to tutorial: https://dev.to/javascriptacademy/creating-a-memory-card-game-with-html-css-and-javascript-57g1
-- zyBook, CSC 2900 Web Programming II
-- Claude (AI assistant by Anthropic, https://claude.ai)
-- Card and face art is from the DAEMON LIFE TCG (daemonlife.com) owned by Motz Creations LLC. VT323 font from Google Fonts.
+Nagy, A. (n.d.). *Creating a memory card game with HTML, CSS, and JavaScript*. DEV Community. https://dev.to/javascriptacademy/creating-a-memory-card-game-with-html-css-and-javascript-57g1
+
+zyBooks. (2026). *CSC 2900 Web Programming II* [Interactive textbook]. Wiley.
+
+Code Sketch. (n.d.). *Memory game in vanilla JavaScript* [Video]. YouTube. https://www.youtube.com/watch?v=eMhiMsEC9Uk
+
+The Coding Train. (n.d.). *1.1: fetch() - Working with data & APIs in JavaScript* [Video]. YouTube. https://www.youtube.com/watch?v=tc8DU14qX6I
+
+Anthropic. (2026). *Claude* (Opus 5.5 and Fable 5.2) [Large language model]. https://claude.ai
+
+W3Schools. (n.d.). *HTML canvas rotate() method*. https://www.w3schools.com/tags/canvas_rotate.asp
+
+W3Schools. (n.d.). *How TO - Flip card*. https://www.w3schools.com/howto/howto_css_flip_card.asp
+
+W3Schools. (n.d.). *JavaScript modules*. https://www.w3schools.com/js/js_modules.asp
