@@ -1,0 +1,8 @@
+/* the only font the game uses. VT323, loaded from the site's fonts folder */
+@font-face {
+  font-family: 'VT323';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../../fonts/vt323-latin-400-normal.woff2) format('woff2');
+}

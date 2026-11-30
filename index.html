@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAEMON LIFE Memory</title>
+
+  <!-- unlisted: keep it out of search -->
+  <meta name="robots" content="noindex, nofollow, noarchive">
+
+  <!-- fonts. VT323 = the same font the DAEMON LIFE wordmark uses on daemonlife.com.
+       this copy loads the font from the site's own files (the site blocks outside fonts).
+       css/fonts.css here only has VT323, the one font the game uses -->
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- title. canvas logo gets drawn by logo.js -->
+  <header>
+    <canvas id="logo" width="480" height="110" aria-label="DAEMON LIFE"></canvas>
+    <p id="instructions">Match the card with the corresponding character.</p>
+  </header>
+
+  <main>
+    <!-- moves + new game button -->
+    <div id="hud">
+      <span>Moves: <span id="moves">0</span></span>
+      <button id="new-game">New Game</button>
+    </div>
+
+    <!-- win message. hidden until every pair is found -->
+    <p id="win" hidden></p>
+
+    <!-- the board. board.js drops the cards in.
+         the message inside only shows if the game never starts, like opening the file with a double click.
+         startGame empties the board before it deals, so the message goes away by itself when the game works -->
+    <div id="board">
+      <p id="no-load">Game didn't load. Run it from a server (VS Code Live Server). See the README.</p>
+    </div>
+  </main>
+
+  <!-- start it. type="module" so main.js can import the other files -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

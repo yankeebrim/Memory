@@ -1,0 +1,14 @@
+[
+  { "name": "daemon", "image": "img/card-daemon.webp" },
+  { "name": "daemon", "image": "img/face-daemon.webp" },
+  { "name": "ada",    "image": "img/card-ada.webp" },
+  { "name": "ada",    "image": "img/face-ada.webp" },
+  { "name": "red",    "image": "img/card-red.webp" },
+  { "name": "red",    "image": "img/face-red.webp" },
+  { "name": "blue",   "image": "img/card-blue.webp" },
+  { "name": "blue",   "image": "img/face-blue.webp" },
+  { "name": "green",  "image": "img/card-green.webp" },
+  { "name": "green",  "image": "img/face-green.webp" },
+  { "name": "purple", "image": "img/card-purple.webp" },
+  { "name": "purple", "image": "img/face-purple.webp" }
+]
