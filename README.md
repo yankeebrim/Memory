@@ -2,6 +2,7 @@ Final submission of the project following presentation
 
 ### references
 Sources the game was built from.
+
 Anthropic. (2026). Claude (Opus 5.5 and Fable 5.2) [Large language model]. https://claude.ai
 
 Code Sketch. (n.d.). Memory game in vanilla JavaScript [Video]. YouTube. https://www.youtube.com/watch?v=eMhiMsEC9Uk
